@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | CG Infinity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <img src="resources/logo.png" class="logo">
+        <div class="right-nav">
+            <a href="login.html">Login</a>
+            <a href="contacts.html">Contacts</a>
+            <a href="about.html">About</a>
+        </div>
+    </header>
+    <main class="signup">
+        <section class="loginform">
+            <h1>Join CG Infinity</h1>
+            Create your account below
+            <br><br>
+            <form action="login.html" class="signupform">
+                
+                <input id="name" name="name" type="text" placeholder="Enter your name">
+                <input name="email" type="email" placeholder="john@gmail.com">
+                
+                <select id="Gender" name="Gender">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+                <input id="experience" name="experience" type="number" placeholder="Enter your experience in years">
+
+                <input id="password" name="password" type="password" placeholder="Enter your password">
+                <input id="confirm-password" name="confirm-password" type="password" placeholder="Confirm your password">
+
+                <input id="contact" name="contact" type="tel" placeholder="Enter phone number">
+                
+                <div>
+                    <button type="submit">Register</button>
+                    <button type="reset">Reset</button>
+                </div>
+            </form>
+        </section>
+    </main> 
+
+    <footer class="footer">
+        <p>© 2026 CG Infinity. Established 1998 &nbsp;·&nbsp; Dallas, Texas &nbsp;·&nbsp; All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | CG Infinity</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-image: url('https://picsum.photos/seed/dashbg2026/1600/900');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <img src="resources/logo.png" class="logo">
+        <div class="right-nav">
+            <a href="index.html">Home</a>
+            <a href="contacts.html">Contacts</a>
+            <a href="about.html">About</a>
+        </div>
+    </header>
+
+    <main class="userhome">
+        <section class="profile">
+            <div class="userinfo">
+                <img src="https://picsum.photos/seed/tanishq/200/200">
+                <p>
+                    Tanishq Verma
+                    <br>
+                    Experience - NA
+                    <br>
+                    AI Engineer
+                </p>
+            </div>
+
+            <div class="logout">
+                <a href="login.html">Logout</a>
+            </div>
+        </section>
+
+        <section class="info-tabs-container">
+            <div class="info-tabs">
+                <div class="info-tab active" onclick="showTab('personal')">Personal Information</div>
+                <div class="info-tab" onclick="showTab('skills')">Technical Skills</div>
+                <div class="info-tab" onclick="showTab('contact')">Contact Information</div>
+            </div>
+            <div class="info-content" id="info-content">
+                <p><strong>Name:</strong> Tanishq Verma</p>
+                <p><strong>Designation:</strong> AI Engineer</p>
+                <p><strong>Experience:</strong> NA</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const content = {
+            personal: `<p><strong>Name:</strong> Tanishq Verma</p>
+                       <p><strong>Designation:</strong> AI Engineer</p>
+                       <p><strong>Experience:</strong> NA</p>`,
+            skills:  `<p><strong>Languages:</strong> Python, HTML, CSS, JavaScript</p>
+                      <p><strong>Frameworks:</strong> LangChain, FastAPI</p>
+                      <p><strong>Tools:</strong> VS Code, Git, Docker</p>`,
+            contact: `<p><strong>Email:</strong> tanishq.verma@cginfinity.com</p>
+                      <p><strong>Phone:</strong> 9x2x2xx3x2</p>
+                      <p><strong>Location:</strong> India</p>`
+        };
+
+        function showTab(key) {
+            document.getElementById('info-content').innerHTML = content[key];
+            document.querySelectorAll('.info-tab').forEach(t => t.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+
+    <footer class="footer">
+        <p>© 2026 CG Infinity. Established 1998 &nbsp;·&nbsp; Dallas, Texas &nbsp;·&nbsp; All rights reserved.</p>
+    </footer>
+</body>
+</html>
